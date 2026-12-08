@@ -16,17 +16,15 @@
 - CSS Grid
 - Responsive Design 
 - JavaScript
+- React
+- Node.js
 - Git
 - GitHub
-- Node.js
 - Visual Studio Code (VS Code)
 
 ## 📚 Atualmente estudando
 
-- React
 - TypeScript
-- Consumo de APIs
-- SQL (banco de dados)
 - Desenvolvimento Back-end
 - Desenvolvimento Mobile
 
