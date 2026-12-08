@@ -33,11 +33,7 @@
 - ✉️ **E-mail:** [andrecerqueirasilva@gmail.com](mailto:andrecerqueirasilva@gmail.com)
 - 💼 **LinkedIn:** www.linkedin.com/in/andrecerqueira12
 - 🌐 **Portfólio:** https://andrecerqueira-dev.github.io/portfolio-andre-cerqueira/
-- <p>
-  <a href="https://github.com/andrecerqueira-dev/portfolio-andre-cerqueira/blob/main/Andr%C3%A9%20CerqueiraCV.pdf" target="_blank">
-    <img src="https://img.shields.io/badge/_MEU_CURRÍCULO-PDF-red?style=for-the-badge" alt="Meu Currículo em PDF">
-  </a>
-</p>
+- 📄 [Currículo PDF](./CV-André%20Cerqueira.pdf)
 ---
 
 ⭐ Obrigado pela visita ao meu perfil!  
